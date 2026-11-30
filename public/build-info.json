@@ -1,0 +1,29 @@
+{
+  "builtAt": "2026-11-30T11:31:42.560Z",
+  "files": [
+    {
+      "path": "assets/index-Cm8fawxa.js",
+      "bytes": 223434,
+      "gzip": 69856
+    },
+    {
+      "path": "assets/index-DlhL798u.css",
+      "bytes": 5790,
+      "gzip": 1951
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 298,
+      "gzip": 167
+    },
+    {
+      "path": "index.html",
+      "bytes": 707,
+      "gzip": 476
+    }
+  ],
+  "totals": {
+    "bytes": 230229,
+    "gzip": 72450
+  }
+}

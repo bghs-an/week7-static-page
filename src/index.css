@@ -1,0 +1,59 @@
+:root {
+  --paper: #f2f2ee;
+  --ink: #171915;
+  --ink-soft: #41463e;
+  --muted: #74796d;
+  --rule: #c9ccc0;
+  --accent: #1f6f5c;
+  --band: #171c19;
+  --band-text: #e8e9e0;
+  --band-muted: #959b8f;
+  --band-rule: #2e352f;
+
+  --serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;
+  --sans: 'Noto Sans SC', 'Microsoft YaHei UI', 'Segoe UI', system-ui, sans-serif;
+  --mono: 'Maple Mono NF CN', 'Cascadia Code', Consolas, monospace;
+
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: rgba(31, 111, 92, 0.16);
+}
